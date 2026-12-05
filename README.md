@@ -10,7 +10,7 @@ Steam판 Defilade Demo v0.1.212의 메뉴, 튜토리얼, 건설·생산 카드, 
 
 | 항목 | 검증 환경 |
 | --- | --- |
-| 게임 | Windows용 Steam Defilade Demo v0.1.212 · 빌드 27136715 |
+| 게임 | Defilade Demo v0.1.212 · 빌드 27136715 |
 | 모드 로더 | DefiladeSE 1.0.0 |
 | 한국어 패치 | Defilade korean |
 
