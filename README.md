@@ -26,7 +26,7 @@ Steam판 Defilade Demo v0.1.212의 메뉴, 튜토리얼, 건설·생산 카드, 
 
 ```text
 mods/
-└── defilade\_korean/
+└── defilade_korean/
     ├── main.gd
     └── mod.json
 ```
