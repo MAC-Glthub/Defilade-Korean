@@ -11,12 +11,12 @@ Steam판 Defilade Demo v0.1.212의 메뉴, 튜토리얼, 건설·생산 카드, 
 |항목|검증 환경|
 |-|-|
 |게임|Defilade Demo v0.1.212 · 빌드 27136715|
-|모드 로더|DefiladeSE 1.0.0|
+|모드 로더|DefiladeSE 1.1.0|
 |한국어 패치|Defilade korean|
 
 ## 설치
 
-1. **DefiladeSE 1.0.0**을 설치합니다. [DefiladeSE 다운로드](https://www.nexusmods.com/defilade/mods/3)
+1. **DefiladeSE 1.1.0**을 설치합니다. [DefiladeSE 다운로드](https://www.nexusmods.com/defilade/mods/3)
 2. `mods/defilade\_korean` 폴더를 게임 설치 폴더의 `mods` 안에 복사합니다.
 3. 게임을 실행하고 **F9 → Mods \& Settings**에서 **Defilade 한국어**가 켜져 있는지 확인합니다.
 
