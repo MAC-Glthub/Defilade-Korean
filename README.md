@@ -17,7 +17,7 @@ Steam판 Defilade Demo v0.1.212의 메뉴, 튜토리얼, 건설·생산 카드, 
 ## 설치
 
 1. **DefiladeSE 1.1.0**을 설치합니다. [DefiladeSE 다운로드](https://www.nexusmods.com/defilade/mods/3)                                                           
-   압축파일에서 mods 폴더와 libsentry.windows.release.x86_64.dll 파일을 게임 설치 폴더에 붙어넣기합니다.
+   ㄴ 압축파일에서 mods 폴더와 libsentry.windows.release.x86_64.dll 파일을 게임 설치 폴더에 붙어넣기합니다.
    
 2. `mods/defilade\_korean` 폴더를 게임 설치 폴더의 `mods` 안에 복사합니다.
 3. 게임을 실행하고 **F9 → Mods \& Settings**에서 **Defilade 한국어**가 켜져 있는지 확인합니다.
