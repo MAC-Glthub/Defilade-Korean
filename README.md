@@ -4,7 +4,7 @@ Steam판 Defilade Demo v0.1.212의 메뉴, 튜토리얼, 건설·생산 카드, 
 
 ## 다운로드
 
-이 저장소의 **Releases**에서 **Defilade korean**의 ZIP 파일을 받으세요.
+이 저장소의 **Releases**에서 **Defilade korean** ZIP 파일을 받으세요.
 
 ## 호환 버전
 
