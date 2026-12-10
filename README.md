@@ -1,6 +1,6 @@
 # Defilade 데모 비공식 한글패치
 
-Steam판 Defilade Demo v0.1.212의 메뉴, 튜토리얼, 건설·생산 카드, 유닛 상태창, 전투 알림과 무전 자막 등을 한국어로 표시하는 팬 번역입니다.
+Steam판 Defilade Demo v0.1.212의 메뉴, 튜토리얼, 건설·생산 카드, 유닛 상태창, 전투 알림과 무전 자막 등을 한국어로 표시하는 번역패치입니다.
 
 ## 다운로드
 
@@ -19,7 +19,7 @@ Steam판 Defilade Demo v0.1.212의 메뉴, 튜토리얼, 건설·생산 카드, 
 1. **DefiladeSE 1.1.0**을 설치합니다. [DefiladeSE 다운로드](https://www.nexusmods.com/defilade/mods/3)                                                           
    ㄴ 압축파일에서 mods 폴더와 libsentry.windows.release.x86_64.dll 파일을 게임 설치 폴더에 붙어넣기합니다.
    
-2. `mods/defilade_korean` 폴더를 게임 설치 폴더의 `mods` 안에 복사합니다.
+2. 릴리즈에서 다운받은 입축파일 속 `mods/defilade_korean` 폴더를 게임 설치 폴더의 `mods` 안에 복사합니다.
 3. 게임을 실행하고 **F9 → Mods \& Settings**에서 **Defilade 한국어**가 켜져 있는지 확인합니다.
 
 설치가 끝나면 게임 폴더 안에 다음 두 파일이 있습니다.
