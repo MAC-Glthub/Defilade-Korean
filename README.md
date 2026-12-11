@@ -30,6 +30,7 @@ mods/
     ├── main.gd
     └── mod.json
 ```
+<img width="636" height="232" alt="image" src="https://github.com/user-attachments/assets/64b22cd2-3b6d-43f5-8eca-29e8cc0db65e" />
 
 ## 번역 오류 제보
 
